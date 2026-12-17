@@ -1,0 +1,362 @@
+[
+ {
+  "software": "photoshop",
+  "category": "Social Media Posts",
+  "slug": "social-media-posts",
+  "order": 1,
+  "page": 7,
+  "file": "assets/images/photoshop/01-social-media-posts-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "photoshop",
+  "category": "Festival Posts",
+  "slug": "festival-posts",
+  "order": 2,
+  "page": 9,
+  "file": "assets/images/photoshop/02-festival-posts-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "photoshop",
+  "category": "Web Banners",
+  "slug": "web-banners",
+  "order": 3,
+  "page": 11,
+  "file": "assets/images/photoshop/03-web-banners-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "photoshop",
+  "category": "Mockup Designs",
+  "slug": "mockup-designs",
+  "order": 4,
+  "page": 13,
+  "file": "assets/images/photoshop/04-mockup-designs-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Creative Effects",
+  "slug": "creative-effects",
+  "order": 5,
+  "page": 15,
+  "file": "assets/images/photoshop/05-creative-effects-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Creative Effects",
+  "slug": "creative-effects",
+  "order": 5,
+  "page": 16,
+  "file": "assets/images/photoshop/05-creative-effects-02.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Creative Effects",
+  "slug": "creative-effects",
+  "order": 5,
+  "page": 17,
+  "file": "assets/images/photoshop/05-creative-effects-03.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Product Designs",
+  "slug": "product-designs",
+  "order": 6,
+  "page": 19,
+  "file": "assets/images/photoshop/06-product-designs-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Packaging Designs",
+  "slug": "packaging-designs",
+  "order": 7,
+  "page": 21,
+  "file": "assets/images/photoshop/07-packaging-designs-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Packaging Designs",
+  "slug": "packaging-designs",
+  "order": 7,
+  "page": 22,
+  "file": "assets/images/photoshop/07-packaging-designs-02.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Packaging Designs",
+  "slug": "packaging-designs",
+  "order": 7,
+  "page": 23,
+  "file": "assets/images/photoshop/07-packaging-designs-03.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Typography",
+  "slug": "typography",
+  "order": 8,
+  "page": 25,
+  "file": "assets/images/photoshop/08-typography-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "photoshop",
+  "category": "Thumbnails",
+  "slug": "thumbnails",
+  "order": 9,
+  "page": 27,
+  "file": "assets/images/photoshop/09-thumbnails-01.jpeg",
+  "width": 1143,
+  "height": 820
+ },
+ {
+  "software": "coreldraw",
+  "category": "Visiting Cards",
+  "slug": "visiting-cards",
+  "order": 1,
+  "page": 31,
+  "file": "assets/images/coreldraw/01-visiting-cards-01.jpeg",
+  "width": 1767,
+  "height": 882
+ },
+ {
+  "software": "coreldraw",
+  "category": "Poster Designs",
+  "slug": "poster-designs",
+  "order": 2,
+  "page": 33,
+  "file": "assets/images/coreldraw/02-poster-designs-01.jpeg",
+  "width": 1529,
+  "height": 1017
+ },
+ {
+  "software": "coreldraw",
+  "category": "Label Designs",
+  "slug": "label-designs",
+  "order": 3,
+  "page": 35,
+  "file": "assets/images/coreldraw/03-label-designs-01.jpeg",
+  "width": 1529,
+  "height": 1018
+ },
+ {
+  "software": "coreldraw",
+  "category": "Menu Cards",
+  "slug": "menu-cards",
+  "order": 4,
+  "page": 37,
+  "file": "assets/images/coreldraw/04-menu-cards-01.jpeg",
+  "width": 1529,
+  "height": 1018
+ },
+ {
+  "software": "coreldraw",
+  "category": "Catalogue Designs",
+  "slug": "catalogue-designs",
+  "order": 5,
+  "page": 39,
+  "file": "assets/images/coreldraw/05-catalogue-designs-01.jpeg",
+  "width": 1483,
+  "height": 1050
+ },
+ {
+  "software": "coreldraw",
+  "category": "Brochures",
+  "slug": "brochures",
+  "order": 6,
+  "page": 41,
+  "file": "assets/images/coreldraw/06-brochures-01.jpeg",
+  "width": 1482,
+  "height": 1050
+ },
+ {
+  "software": "coreldraw",
+  "category": "Invitation Cards",
+  "slug": "invitation-cards",
+  "order": 7,
+  "page": 43,
+  "file": "assets/images/coreldraw/07-invitation-cards-01.jpeg",
+  "width": 1665,
+  "height": 936
+ },
+ {
+  "software": "coreldraw",
+  "category": "Certificates",
+  "slug": "certificates",
+  "order": 8,
+  "page": 45,
+  "file": "assets/images/coreldraw/08-certificates-01.jpeg",
+  "width": 1526,
+  "height": 1016
+ },
+ {
+  "software": "coreldraw",
+  "category": "Letter Pads",
+  "slug": "letter-pads",
+  "order": 9,
+  "page": 47,
+  "file": "assets/images/coreldraw/09-letter-pads-01.jpeg",
+  "width": 1491,
+  "height": 1055
+ },
+ {
+  "software": "coreldraw",
+  "category": "Timetables",
+  "slug": "timetables",
+  "order": 10,
+  "page": 49,
+  "file": "assets/images/coreldraw/10-timetables-01.jpeg",
+  "width": 1491,
+  "height": 1047
+ },
+ {
+  "software": "illustrator",
+  "category": "Cartoon Stickers",
+  "slug": "cartoon-stickers",
+  "order": 1,
+  "page": 53,
+  "file": "assets/images/illustrator/01-cartoon-stickers-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "illustrator",
+  "category": "Doodle Backgrounds",
+  "slug": "doodle-backgrounds",
+  "order": 2,
+  "page": 55,
+  "file": "assets/images/illustrator/02-doodle-backgrounds-01.jpeg",
+  "width": 1671,
+  "height": 941
+ },
+ {
+  "software": "illustrator",
+  "category": "Vector Backgrounds",
+  "slug": "vector-backgrounds",
+  "order": 3,
+  "page": 57,
+  "file": "assets/images/illustrator/03-vector-backgrounds-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "illustrator",
+  "category": "Vector Illustrations",
+  "slug": "vector-illustrations",
+  "order": 4,
+  "page": 59,
+  "file": "assets/images/illustrator/04-vector-illustrations-01.jpeg",
+  "width": 1672,
+  "height": 941
+ },
+ {
+  "software": "illustrator",
+  "category": "Isometric Designs",
+  "slug": "isometric-designs",
+  "order": 5,
+  "page": 61,
+  "file": "assets/images/illustrator/05-isometric-designs-01.jpeg",
+  "width": 1671,
+  "height": 941
+ },
+ {
+  "software": "illustrator",
+  "category": "Logo Designs",
+  "slug": "logo-designs",
+  "order": 6,
+  "page": 63,
+  "file": "assets/images/illustrator/06-logo-designs-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Visiting Cards",
+  "slug": "visiting-cards",
+  "order": 7,
+  "page": 65,
+  "file": "assets/images/illustrator/07-visiting-cards-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Perspective 3D Buildings",
+  "slug": "perspective-3d-buildings",
+  "order": 8,
+  "page": 67,
+  "file": "assets/images/illustrator/08-perspective-3d-buildings-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Gaming Buttons",
+  "slug": "gaming-buttons",
+  "order": 9,
+  "page": 69,
+  "file": "assets/images/illustrator/09-gaming-buttons-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Infographic Elements",
+  "slug": "infographic-elements",
+  "order": 10,
+  "page": 71,
+  "file": "assets/images/illustrator/10-infographic-elements-01.jpeg",
+  "width": 1420,
+  "height": 1108
+ },
+ {
+  "software": "illustrator",
+  "category": "Typography",
+  "slug": "typography",
+  "order": 11,
+  "page": 73,
+  "file": "assets/images/illustrator/11-typography-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Book Covers",
+  "slug": "book-covers",
+  "order": 12,
+  "page": 75,
+  "file": "assets/images/illustrator/12-book-covers-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ },
+ {
+  "software": "illustrator",
+  "category": "Invitation Cards",
+  "slug": "invitation-cards",
+  "order": 13,
+  "page": 77,
+  "file": "assets/images/illustrator/13-invitation-cards-01.jpeg",
+  "width": 1536,
+  "height": 1024
+ }
+]
